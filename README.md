@@ -1,4 +1,4 @@
-# Hyprland Config
+# 🌀 Hyprland Config
 
 > ⚠️ **Ce dépôt est archivé et n'est plus maintenu.**
 
